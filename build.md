@@ -1,4 +1,4 @@
-GooglePhotos: 7.92.0.977185651  
+GooglePhotos: 8.2.1.1030128190  
 Morphe-Music: 9.51.51  
 Morphe-YouTube: 21.50.524  
 
@@ -7,8 +7,8 @@ Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and
 
 [revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)
   
-Patches: crimera/piko/patches-3.13.0-dev.4.mpp  
-[Changelog](https://github.com/crimera/piko/releases/tag/v3.13.0-dev.4)
+Patches: crimera/piko/patches-3.13.0-dev.5.mpp  
+[Changelog](https://github.com/crimera/piko/releases/tag/v3.13.0-dev.5)
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar  
 Patches: MorpheApp/morphe-patches/patches-2.7.0.mpp  
@@ -19,7 +19,7 @@ Patches: MorpheApp/morphe-patches/patches-2.7.0.mpp
 [Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0)
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar  
-Patches: RookieEnough/De-Vanced/patches-1.6.7.mpp  
-[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.7)
+Patches: RookieEnough/De-Vanced/patches-1.7.0.mpp  
+[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.7.0)
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar    
