@@ -7,19 +7,19 @@ Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and
 
 [revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)
   
-Patches: crimera/piko/patches-3.13.0-dev.5.mpp  
-[Changelog](https://github.com/crimera/piko/releases/tag/v3.13.0-dev.5)
+Patches: crimera/piko/patches-3.13.0.mpp  
+[Changelog](https://github.com/crimera/piko/releases/tag/v3.13.0)
+
+CLI: MorpheApp/morphe-cli/morphe-desktop-2.9.0-dev.1-all.jar  
+Patches: MorpheApp/morphe-patches/patches-2.8.0.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0)
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar  
-Patches: MorpheApp/morphe-patches/patches-2.7.0.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0)
+Patches: MorpheApp/morphe-patches/patches-2.8.0.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0)
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar  
-Patches: MorpheApp/morphe-patches/patches-2.7.0.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0)
-
-CLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar  
-Patches: RookieEnough/De-Vanced/patches-1.7.0.mpp  
-[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.7.0)
+Patches: RookieEnough/De-Vanced/patches-1.8.0.mpp  
+[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.8.0)
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar    
